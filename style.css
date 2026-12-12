@@ -58,7 +58,7 @@ h1 em{font-style:normal;color:var(--accent)}
 footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding:22px 0 90px;color:var(--muted);font-size:13px}
 .float-wa{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:var(--wa);color:#06260f;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.4);z-index:30}
 .float-wa svg{width:30px;height:30px}
-@media (max-width:760px){.hero{grid-template-columns:1fr}.photo{max-width:320px;margin:0 auto;order:-1}.two{grid-template-columns:1fr}nav a:not(.nav-cta){display:none}}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.photo{width:min(320px,100%);margin:0 auto;order:-1}.two{grid-template-columns:1fr}nav a:not(.nav-cta){display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 .edu{display:flex;gap:18px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px}
